@@ -23,4 +23,4 @@ This repository contains the following files:
 ## References
 
 - Borghoff et al, "PRINCE – A Low-Latency Block Cipher for Pervasive Computing Applications", ASIACRYPT 2012
-- lowRISC, ["OpenTitan"](https://github.com/lowRISC/opentitan/blob/master/hw/ip/prim/rtl/prim_prince.sv).
+- lowRISC, "[OpenTitan](https://github.com/lowRISC/opentitan/blob/master/hw/ip/prim/rtl/prim_prince.sv)".
